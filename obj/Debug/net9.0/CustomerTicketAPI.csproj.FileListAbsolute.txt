@@ -1,0 +1,8 @@
+/Users/nitishkumar/Projects/Dotnet/CustomerTicketAPI/CustomerTicketAPI/obj/Debug/net9.0/CustomerTicketAPI.csproj.AssemblyReference.cache
+/Users/nitishkumar/Projects/Dotnet/CustomerTicketAPI/CustomerTicketAPI/obj/Debug/net9.0/rpswa.dswa.cache.json
+/Users/nitishkumar/Projects/Dotnet/CustomerTicketAPI/CustomerTicketAPI/obj/Debug/net9.0/CustomerTicketAPI.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nitishkumar/Projects/Dotnet/CustomerTicketAPI/CustomerTicketAPI/obj/Debug/net9.0/CustomerTicketAPI.AssemblyInfoInputs.cache
+/Users/nitishkumar/Projects/Dotnet/CustomerTicketAPI/CustomerTicketAPI/obj/Debug/net9.0/CustomerTicketAPI.AssemblyInfo.cs
+/Users/nitishkumar/Projects/Dotnet/CustomerTicketAPI/CustomerTicketAPI/obj/Debug/net9.0/CustomerTicketAPI.csproj.CoreCompileInputs.cache
+/Users/nitishkumar/Projects/Dotnet/CustomerTicketAPI/CustomerTicketAPI/obj/Debug/net9.0/CustomerTicketAPI.MvcApplicationPartsAssemblyInfo.cs
+/Users/nitishkumar/Projects/Dotnet/CustomerTicketAPI/CustomerTicketAPI/obj/Debug/net9.0/CustomerTicketAPI.MvcApplicationPartsAssemblyInfo.cache
